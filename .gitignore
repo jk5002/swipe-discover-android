@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+/app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+*.hprof
+
+# Local config (machine-specific — must not be committed)
+local.properties
+
+# Keystores & secrets
+*.jks
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.apk
+*.aab

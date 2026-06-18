@@ -478,6 +478,7 @@ fun SwipeableCard(
                                     labelColor = Indigo
                                 ),
                                 border = AssistChipDefaults.assistChipBorder(
+                                    enabled = true,
                                     borderColor = Indigo.copy(alpha = 0.3f)
                                 )
                             )
