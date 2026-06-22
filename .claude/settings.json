@@ -1,0 +1,11 @@
+{
+  "extraKnownMarketplaces": {
+    "DietrichGebert": {
+      "source": "github",
+      "repo": "DietrichGebert/ponytail"
+    }
+  },
+  "enabledPlugins": {
+    "ponytail@DietrichGebert": true
+  }
+}
